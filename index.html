@@ -20,6 +20,7 @@
   --acc:#aab6ff;
   --hot:#ff7d8e;
   --warm:#ffb45e;
+  --gold:#f2b705;
   --ok:#6fdcaf;
   --f:1;
   --pad:20px;
@@ -81,11 +82,13 @@ section{scroll-margin-top:8px}
 /* Day rows */
 .day{border-bottom:1px solid var(--line)}
 .dh{width:100%;display:grid;grid-template-columns:calc(78px * var(--f)) 1fr 20px;gap:0 12px;align-items:start;padding:20px 0;text-align:left;min-height:44px}
-.dd{font-size:calc(30px * var(--f));font-weight:200;line-height:1.1;letter-spacing:.02em}
+.dd{font-size:calc(30px * var(--f));font-weight:200;color:var(--gold);line-height:1.1;letter-spacing:.02em}
 .dw{font-size:calc(11px * var(--f));color:var(--text3);letter-spacing:.18em;margin-top:6px;white-space:nowrap}
 .day.today .dd,.day.today .dw{color:var(--hot)}
 .day.today .dw::after{content:" · TODAY"}
-.dt{font-size:calc(17px * var(--f));font-weight:600;line-height:1.45}
+.dt{font-size:calc(17px * var(--f));font-weight:600;line-height:1.45;color:var(--gold)}
+.dsum{margin:0 0 6px;padding:2px 0 16px;border-bottom:1px dashed var(--line2)}
+.dsum li{color:var(--text)}
 .ds{font-size:calc(14.5px * var(--f));color:var(--text2);line-height:1.65;margin-top:4px}
 .dst{font-size:calc(12.5px * var(--f));color:var(--acc);margin-top:8px;letter-spacing:.06em}
 .chev{color:var(--text3);margin-top:8px;transition:transform .5s var(--ease)}
@@ -274,13 +277,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/11</div><div class="dw">MON</div></div>
       <div>
-        <div class="dt">抵達仙台 · 兩路會合</div>
-        <div class="ds">東京組成田落地、八重洲吃エリックサウス、東京站多逛一會再搭はやぶさ北上；仙台組 14:25 直飛落地、逛仙台站、商店街與藤崎百貨。19:00 善治郎別館（五橋橫丁）牛舌會合。</div>
+        <div class="dt">兩路北上・仙台會合</div>
         <div class="dst">今晚住 · APA 飯店 TKP 仙台車站北</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>抵達日，東京組、仙台組各自移動，晚上會合</li><li>東京組：成田落地，八重洲吃エリックサウス，再搭はやぶさ北上</li><li>仙台組：14:25 直飛落地，逛仙台站、商店街與藤崎百貨</li><li>19:00 善治郎別館牛舌，兩組會合</li></ul><ol class="tl">
       <li class="it key" data-t="07:55">
         <div class="tm"><span class="tv">07:55</span><i class="ln"></i><span class="tv2">12:00</span></div>
         <div class="ti"><span class="grp">東京組</span>桃園 → 成田</div>
@@ -379,13 +381,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/12</div><div class="dw">TUE</div></div>
       <div>
-        <div class="dt">松島 → 青森</div>
-        <div class="ds">五大堂 · 松島海岸散步 · MATSU 蒸牡蠣吃到飽 · 赤い林檎 蘋果派 · A-FACTORY · 睡魔之家 · 元祖炉ばた</div>
+        <div class="dt">松島牡蠣・青森睡魔</div>
         <div class="dst">今晚住 · APA 飯店 TKP 仙台車站北</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>五大堂、松島海岸散步</li><li>MATSU 蒸牡蠣吃到飽</li><li>はやぶさ北上青森：赤い林檎蘋果派、A-FACTORY、睡魔之家</li><li>回仙台，元祖炉ばた</li></ul><ol class="tl">
       <li class="it key" data-t="08:16">
         <div class="tm"><span class="tv">08:16</span><i class="ln"></i><span class="tv2">08:56</span></div>
         <div class="ti">仙台 → 松島海岸</div>
@@ -479,13 +480,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/13</div><div class="dw">WED</div></div>
       <div>
-        <div class="dt">福島 → 銀山溫泉</div>
-        <div class="ds">上午仙台自由 · 福島円盤餃子午餐 · 山形新幹線つばさ · 包車看銀山燈火</div>
+        <div class="dt">銀山溫泉・雪夜煤燈</div>
         <div class="dst">今晚住 · APA 飯店 TKP 仙台車站北</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>上午仙台自由</li><li>福島円盤餃子午餐</li><li>山形新幹線つばさ到大石田</li><li>包車看銀山溫泉燈火</li><li>回仙台牛たん通り晚餐</li></ul><ol class="tl">
       <li class="it" data-t="10:00">
         <div class="tm"><span class="tv">10:00</span><i class="ln"></i></div>
         <div class="ti">仙台上午自由活動</div>
@@ -552,13 +552,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/14</div><div class="dw">THU</div></div>
       <div>
-        <div class="dt">移動函館</div>
-        <div class="ds">はやぶさ 車上吃駅弁 · 五稜郭 · 金森赤レンガ倉庫 · 函館山夜景 · 函館ビヤホール</div>
+        <div class="dt">北渡函館・山頂夜景</div>
         <div class="dst">今晚住 · APA 函館站前</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>はやぶさ車上吃駅弁</li><li>五稜郭、金森赤レンガ倉庫</li><li>函館山夜景</li><li>函館ビヤホール晚餐</li></ul><ol class="tl">
       <li class="it" data-t="09:30">
         <div class="tm"><span class="tv">09:30</span><i class="ln"></i></div>
         <div class="ti">退房 · 前往仙台站</div>
@@ -631,13 +630,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/15</div><div class="dw">FRI</div></div>
       <div>
-        <div class="dt">移動札幌</div>
-        <div class="ds">自選函館朝市 · 特急北斗配駅弁 · 狸小路逛街 · 帝王蟹吃到飽</div>
+        <div class="dt">特急北斗・帝王蟹宴</div>
         <div class="dst">今晚住 · APA 札幌大通站前西</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>自選函館朝市</li><li>特急北斗配駅弁到札幌</li><li>狸小路逛街</li><li>帝王蟹吃到飽</li></ul><ol class="tl">
       <li class="it" data-t="07:30">
         <div class="tm"><span class="tv">07:30</span><i class="ln"></i></div>
         <div class="ti">自選 — 函館朝市 早餐</div>
@@ -693,13 +691,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/16</div><div class="dw">SAT</div></div>
       <div>
-        <div class="dt">旭川一日 · 雪國動物園</div>
-        <div class="ds">旭山動物園企鵝散步 · 旭川拉麵村 · 男山酒造試飲 · 晚上薄野海鮮居酒屋</div>
+        <div class="dt">旭川雪國・企鵝散步</div>
         <div class="dst">今晚住 · APA 札幌大通站前西</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>旭山動物園企鵝散步</li><li>旭川拉麵村</li><li>男山酒造試飲</li><li>晚上薄野海鮮居酒屋</li></ul><ol class="tl">
       <li class="it" data-t="07:35">
         <div class="tm"><span class="tv">07:35</span><i class="ln"></i></div>
         <div class="ti">飯店出發 · 前往札幌站</div>
@@ -773,13 +770,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/17</div><div class="dw">SUN</div></div>
       <div>
-        <div class="dt">札幌自由行 · 小樽黃昏</div>
-        <div class="ds">自選二条市場 · 燒肉百名店 · 堺町通 · LeTAO · 運河遊船 · 運河旁義大利菜</div>
+        <div class="dt">札幌自由・小樽黃昏</div>
         <div class="dst">今晚住 · APA 札幌大通站前西</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>自選二条市場、燒肉百名店</li><li>小樽堺町通、LeTAO</li><li>運河遊船</li><li>運河旁義大利菜晚餐</li></ul><ol class="tl">
       <li class="it" data-t="08:00">
         <div class="tm"><span class="tv">08:00</span><i class="ln"></i></div>
         <div class="ti">自選 — 二条市場 海鮮丼早餐</div>
@@ -855,13 +851,12 @@ section{scroll-margin-top:8px}
     <button class="dh" aria-expanded="false">
       <div><div class="dd">1/18</div><div class="dw">MON</div></div>
       <div>
-        <div class="dt">返回台灣</div>
-        <div class="ds">虎航組 IT235、亞航組 FD243、星宇組 JX851 由新千歲直飛 · 加拿大航空組經青森轉機</div>
+        <div class="dt">新千歲・各自返台</div>
         <div class="dst">早上退房 APA 札幌 · 今晚回台灣</div>
       </div>
       <svg class="i chev"><use href="#down"/></svg>
     </button>
-    <div class="db"><div class="dbi"><ol class="tl">
+    <div class="db"><div class="dbi"><ul class="bl dsum"><li>虎航 IT235、亞航 FD243、星宇 JX851 由新千歲直飛</li><li>加拿大航空組經青森轉機</li></ul><ol class="tl">
       <li class="it">
         <div class="tm"><span class="tv">早上</span><i class="ln"></i></div>
         <div class="ti">札幌 → 新千歲機場（各組分頭出發）</div>
@@ -1143,7 +1138,7 @@ section{scroll-margin-top:8px}
     if(next){
       var tag=document.createElement('span');tag.className='next';tag.textContent='NEXT';$('.tm',next).appendChild(tag);
       M.textContent=next.getAttribute('data-t')+'  '+titleOf(next);
-      S.textContent=$('.dt',day).textContent+' · '+$('.ds',day).textContent;
+      S.textContent=$('.dt',day).textContent+' · '+$$('.dsum li',day).map(function(l){return l.textContent}).join(' · ');
       target=next;
     }else{
       M.textContent='今天的行程都走完了';
